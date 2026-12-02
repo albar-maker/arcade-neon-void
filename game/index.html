@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>NEON VOID — Arcade Space Shooter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <div id="stage">
+      <canvas id="game" width="960" height="640"></canvas>
+
+      <!-- MAIN MENU -->
+      <div id="menu" class="overlay">
+        <h1 class="title">NEON<span>VOID</span></h1>
+        <p class="tagline">AN ENDLESS NEON SPACE SHOOTER &middot; SURVIVE THE VOID</p>
+        <div class="panel">
+          <p class="panel-label">CHOOSE DIFFICULTY</p>
+          <div class="diff-row">
+            <button class="diff-btn" data-diff="easy" type="button">EASY<br><small>5 lives &middot; slow enemies</small></button>
+            <button class="diff-btn selected" data-diff="normal" type="button">NORMAL<br><small>3 lives &middot; classic arcade</small></button>
+            <button class="diff-btn" data-diff="hard" type="button">HARD<br><small>2 lives &middot; bullet storm</small></button>
+          </div>
+          <button id="btn-start" class="big-btn" type="button">&#9654; LAUNCH MISSION</button>
+          <p class="controls">
+            <b>MOVE</b> WASD / Arrow keys &middot; Mouse / Touch drag<br>
+            <b>FIRE</b> automatic &middot; <b>BOMB</b> Space / B &middot; <b>PAUSE</b> P / Esc &middot; <b>MUTE</b> M
+          </p>
+          <p class="features">
+            5 enemy types &middot; Boss every 5 waves &middot; 7 power-ups &middot; Combo multiplier up to x8<br>
+            Endless waves &middot; Particle explosions &middot; Synthesized soundtrack &amp; SFX
+          </p>
+          <p id="highscore-line" class="highscore"></p>
+          <p id="topscores" class="topscores"></p>
+        </div>
+        <p class="foot">100% code-drawn art &middot; 100% synthesized audio &middot; plays fully offline</p>
+      </div>
+
+      <!-- PAUSE -->
+      <div id="pause" class="overlay hidden">
+        <h1 class="title small">PAUSED</h1>
+        <p class="tagline">THE VOID WAITS FOR NO ONE &mdash; EXCEPT NOW</p>
+        <div class="panel">
+          <p id="pause-stats" class="stats"></p>
+          <button id="btn-resume" class="big-btn" type="button">&#9654; RESUME</button>
+          <button id="btn-restart-pause" class="ghost-btn" type="button">RESTART MISSION</button>
+          <button id="btn-quit-pause" class="ghost-btn" type="button">QUIT TO MENU</button>
+          <p class="controls">P / Esc resume &middot; M mute &middot; R restart</p>
+        </div>
+      </div>
+
+      <!-- GAME OVER -->
+      <div id="gameover" class="overlay hidden">
+        <h1 class="title small red">GAME OVER</h1>
+        <p class="tagline">YOUR SHIP WAS LOST TO THE VOID</p>
+        <div class="panel">
+          <p id="final-stats" class="stats"></p>
+          <p id="new-record" class="record hidden">&#9733; NEW HIGH SCORE! &#9733;</p>
+          <button id="btn-again" class="big-btn" type="button">&#8635; FLY AGAIN</button>
+          <button id="btn-menu" class="ghost-btn" type="button">BACK TO MENU</button>
+          <p class="controls">Press R or Enter to fly again</p>
+        </div>
+      </div>
+
+      <div id="toast"></div>
+    </div>
+    <p id="hintbar">NEON VOID &middot; WASD / Arrows / Mouse / Touch to move &middot; Auto-fire &middot; Space = Bomb &middot; P = Pause &middot; M = Mute</p>
+  </div>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
