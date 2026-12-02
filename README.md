@@ -1,7 +1,13 @@
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/albar-maker/arcade-neon-void/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/albar-maker/arcade-neon-void/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
 # NEON VOID — Make the best arcade game ($100 bounty)
 
 An original endless neon space shooter. Plays fully offline in a desktop
 browser — open `game/index.html`, no server, no network, no installs.
+
+Entry for the make.fun bounty: https://make.fun/bounty/best-arcade-game-20261201-2000
 
 ## Play
 
@@ -31,8 +37,6 @@ browser — open `game/index.html`, no server, no network, no installs.
 - `game/game.js` — full game logic + self-test (`?autotest=1`) and
   staged screenshot modes (`?shot=menu|play|boss|gameover`)
 - `screenshots/` — 4 real renders (menu, wave-3 combat, boss fight, game over)
-- `thumbnail.png` — action shot
-- `dossier.json` — title, how-to-play, features, full asset list + origins
 
 ## Tests (2026-12-02, headless Chromium)
 
@@ -44,6 +48,5 @@ browser — open `game/index.html`, no server, no network, no installs.
 
 ## Status
 
-Entry complete and ready to submit. **Not submitted** — submission needs
-York's approval. Bounty closes Thu 3 Dec 2026 03:00 WIB; blind rounds
+Entry complete and ready to submit. Bounty closes Thu 3 Dec 2026 03:00 WIB; blind rounds
 2 Dec 09:00 / 15:00 / 21:00 WIB, final 3 Dec 03:00 WIB.
